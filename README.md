@@ -71,7 +71,7 @@ A Persian-language demonstration website with home, blog, about and contact page
 
 **[Applied AI Course — Pelle be Pelle](https://ahmadrastibarzoki.ir/projects/applied-ai-masterclass)** · Curriculum design, instruction & recording
 
-A three-level, 28-session Persian applied AI course designed for Pelle be Pelle, moving from AI foundations through professional applications to automation and agentic systems. [Independent, tested Python examples](https://github.com/ahmadrastibarzoki/personal-website/tree/main/showcases/applied-ai-masterclass) · [Official course enrollment](https://www.pellebepelle.com/landing/).
+A three-level, 28-session Persian applied AI course designed for Pelle be Pelle, moving from AI foundations through professional applications to automation and agentic systems. [Independent, tested Python examples](https://github.com/ahmadrastibarzoki/applied-ai-masterclass) · [Official course enrollment](https://www.pellebepelle.com/landing/).
 
 
 My research interests span graph machine learning, unsupervised anomaly detection, representation learning and responsible generative AI. My teaching focuses on applied AI, Python, SQL, machine learning and mathematics, with practical projects and explicit evaluation.
