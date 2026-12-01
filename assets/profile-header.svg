@@ -1,6 +1,6 @@
 <svg width="1400" height="420" viewBox="0 0 1400 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
-  <title id="title">Ahmad Rasti Barzoki — Data Scientist and Machine Learning Engineer</title>
-  <desc id="desc">A professional dark blue profile banner with a subtle graph network motif.</desc>
+  <title id="title">Ahmad Rasti Barzoki — Chief Data Officer and Data &amp; AI Architect</title>
+  <desc id="desc">Dark blue profile banner with a graph motif, highlighting data leadership, applied AI, research and teaching.</desc>
   <defs>
     <linearGradient id="background" x1="0" y1="0" x2="1400" y2="420" gradientUnits="userSpaceOnUse">
       <stop stop-color="#07111F"/>
@@ -45,9 +45,11 @@
   </g>
 
   <rect x="112" y="82" width="76" height="8" rx="4" fill="url(#accent)"/>
-  <text x="112" y="157" fill="#F4F8FF" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">Ahmad Rasti Barzoki</text>
-  <text x="114" y="211" fill="#B9CBE2" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="500">Data Scientist · Machine Learning Engineer</text>
-  <text x="114" y="266" fill="#7FE3DA" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="0.4">APPLIED AI  ·  GRAPH ML  ·  DATA &amp; ANALYTICS</text>
-  <text x="114" y="320" fill="#91A9C4" font-family="Segoe UI, Arial, sans-serif" font-size="19">Evidence-first models. Reproducible systems. Practical decisions.</text>
+  <text x="112" y="147" fill="#F4F8FF" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">Ahmad Rasti Barzoki</text>
+  <text x="114" y="202" fill="#B9CBE2" font-family="Segoe UI, Arial, sans-serif" font-size="27" font-weight="500">Chief Data Officer · Data &amp; AI Architect</text>
+  <text x="114" y="243" fill="#B9CBE2" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="500">Data Scientist · ML Researcher · Instructor</text>
+  <text x="114" y="293" fill="#7FE3DA" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="0.4">APPLIED AI · AI AGENTS · DATA ENGINEERING</text>
+  <text x="114" y="326" fill="#7FE3DA" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="0.4">GRAPH ML · INTELLIGENT AUTOMATION</text>
+  <text x="114" y="370" fill="#91A9C4" font-family="Segoe UI, Arial, sans-serif" font-size="19">From mathematical foundations to reliable intelligent systems.</text>
 </svg>
 
