@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-labelledby="title desc">
+  <title id="title">Ahmad Rasti Barzoki — Applied AI Engineer | AI Systems &amp; Data Platforms</title>
+  <desc id="desc">Professional dark navy banner with a restrained graph and pipeline illustration, highlighting applied AI, data leadership and research.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1400" y2="420" gradientUnits="userSpaceOnUse"><stop stop-color="#081827"/><stop offset="1" stop-color="#142E46"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#9AB6CF" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="1400" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1400" height="420" rx="24" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1398" height="418" rx="23" fill="none" stroke="#36536B" stroke-width="2"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <rect x="72" y="54" width="64" height="6" rx="3" fill="#5EEAD4"/>
+    <text x="72" y="98" font-size="21" font-weight="600" letter-spacing="3" fill="#91C7E4">ENGINEERING · RESEARCH · LEADERSHIP</text>
+    <text x="69" y="171" font-size="58" font-weight="700" letter-spacing="-1.6" fill="#F4F8FF">Ahmad Rasti Barzoki</text>
+    <text x="72" y="231" font-size="35" font-weight="700" fill="#5EEAD4">Applied AI Engineer</text>
+    <text x="72" y="277" font-size="34" font-weight="500" fill="#F4F8FF">AI Systems &amp; Data Platforms</text>
+    <path d="M72 305H856" stroke="#36536B"/>
+    <text x="72" y="343" font-size="22" fill="#C3D3E5">Chief Data Officer · Graph ML · Intelligent Automation</text>
+    <text x="72" y="380" font-size="20" fill="#91C7E4">ahmadrastibarzoki.ir</text>
+  </g>
+  <g fill="none" stroke="#527D9A" stroke-width="2">
+    <path d="M993 111L1098 62L1236 105L1313 212L1236 315L1098 355L993 293L940 212Z"/>
+    <path d="M993 111L1126 210L1098 62M1236 105L1126 210L1313 212M1236 315L1126 210L1098 355M993 293L1126 210L940 212"/>
+    <path d="M993 111L1236 105M993 293L1236 315M1098 62L1098 355" opacity=".38"/>
+    <circle cx="1126" cy="210" r="42" stroke="#5EEAD4" stroke-opacity=".25"/>
+    <circle cx="1126" cy="210" r="27" stroke="#5EEAD4" stroke-opacity=".65"/>
+  </g>
+  <g fill="#91C7E4"><circle cx="993" cy="111" r="7"/><circle cx="1098" cy="62" r="7"/><circle cx="1236" cy="105" r="7"/><circle cx="1313" cy="212" r="7"/><circle cx="1236" cy="315" r="7"/><circle cx="1098" cy="355" r="7"/><circle cx="993" cy="293" r="7"/><circle cx="940" cy="212" r="7"/></g>
+  <circle cx="1126" cy="210" r="13" fill="#5EEAD4"/>
+</svg>

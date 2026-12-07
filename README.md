@@ -1,93 +1,79 @@
-![Ahmad Rasti Barzoki — Chief Data Officer, Data & AI Architect, Data Scientist, ML Researcher and Instructor](./assets/profile-header.svg)
+![Ahmad Rasti Barzoki — Applied AI Engineer | AI Systems & Data Platforms](./assets/profile-header-v2.svg)
 
-[**Website**](https://ahmadrastibarzoki.ir/) · [LinkedIn](https://www.linkedin.com/in/ahmad-rasti-barzoki) · [X](https://x.com/AhmadRastiB) · [CV](https://ahmadrastibarzoki.ir/cv) · [Google Scholar](https://scholar.google.com/citations?user=oDTmVngAAAAJ) · [ORCID](https://orcid.org/0009-0002-7820-1497)
+# Ahmad Rasti Barzoki
+
+**Applied AI Engineer · Chief Data Officer & Head of Data · AI/ML Researcher**
+
+[Website](https://ahmadrastibarzoki.ir/) · [Portfolio](https://ahmadrastibarzoki.ir/projects/) · [CV](https://ahmadrastibarzoki.ir/cv/) · [LinkedIn](https://www.linkedin.com/in/ahmad-rasti-barzoki) · [X](https://x.com/AhmadRastiB) · [Google Scholar](https://scholar.google.com/citations?user=oDTmVngAAAAJ) · [ORCID](https://orcid.org/0009-0002-7820-1497)
 
 ## About
 
-I work at the intersection of **data leadership, AI systems engineering and applied mathematics**. As a Chief Data Officer and Head of Data, I focus on enterprise data architecture, governed analytics, integration and intelligent automation. My background in data science and machine learning shapes how I approach both technical and organizational problems.
+I build reliable AI systems and data platforms, combining technical leadership with hands-on engineering and research. As a Chief Data Officer and Head of Data, I focus on data architecture, governance, analytics, enterprise integration and intelligent automation.
 
-I hold an **M.Sc. in Applied Mathematics — Data Science** from Isfahan University of Technology. My research interests include graph representation learning, graph neural networks and unsupervised anomaly detection. I also design and teach practical AI courses that connect problem formulation with implementation, testing and evaluation.
+I hold an **M.Sc. in Applied Mathematics (Data Science)** from Isfahan University of Technology. My research interests include graph neural networks, representation learning and unsupervised anomaly detection. I also design and teach practical AI courses.
 
-My goal is to build systems that are useful, reproducible and honest about their limitations.
+My approach: define the problem, choose the simplest reliable architecture, test the outcome and document the limitations.
 
 ## Selected projects
 
-### Applied AI & open source
+### Applied AI & software engineering
 
-**[ChatHandoffKit](https://github.com/ahmadrastibarzoki/ChatHandoffKit)** · Python, Git, OAuth
+**[OpenHire — Recruitment Management Platform](https://github.com/ahmadrastibarzoki/openhire-recruitment-platform)**
 
-A local-first CLI for portable project memory, explicit checkpoints and resuming AI-assisted work across conversations. [Experimental v0.2.1 pre-release](https://github.com/ahmadrastibarzoki/ChatHandoffKit/releases/tag/v0.2.1) adds OAuth diagnostics and Drive safety checks. Automated release checks passed on Python 3.10–3.13; live Google-account acceptance remains pending. [Tests and release checks](https://github.com/ahmadrastibarzoki/ChatHandoffKit/actions).
+Five versioned releases evolving from an Excel-backed form through SQLite, PostgreSQL, an admin workspace and an authenticated REST API. The V5 source CI run passed 13 tests, including integration with PostgreSQL.
 
-### Research & machine learning
+Python · FastAPI · SQLAlchemy · SQLite · PostgreSQL
 
-**[Graph Anomaly Detection](https://github.com/ahmadrastibarzoki/graph-anomaly-detection)** · Graph autoencoders, GAT, PyTorch Geometric
+[Interactive browser demo](https://ahmadrastibarzoki.ir/projects/openhire/#demo) · [Case study](https://ahmadrastibarzoki.ir/projects/openhire/) · [Releases](https://github.com/ahmadrastibarzoki/openhire-recruitment-platform/releases) · [CI evidence](https://github.com/ahmadrastibarzoki/openhire-recruitment-platform/actions/runs/47654091010)
 
-A reproducible research reconstruction from my M.Sc. work. Historical thesis results are explicitly separated from reproduced experiments, with dataset provenance and documented limitations.
+The public demo uses fictional data and simulated authentication in an isolated browser environment; the original backend is not publicly deployed.
 
-[![CI](https://github.com/ahmadrastibarzoki/graph-anomaly-detection/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ahmadrastibarzoki/graph-anomaly-detection/actions/workflows/ci.yml)
+**[ChatHandoffKit](https://github.com/ahmadrastibarzoki/ChatHandoffKit)**
 
-### Data engineering & enterprise analytics
+Local-first CLI for portable project memory, Markdown checkpoints and resuming AI-assisted work across conversations. Experimental v0.2.1 adds OAuth diagnostics and Drive safety checks. Offline checks passed; live Google-account acceptance remains pending.
 
-**[Retail Analytics Engineering](https://github.com/ahmadrastibarzoki/retail-analytics-engineering)** · Python, pandas, data validation
+Python · Git · OAuth · Project memory
 
-An independently designed, deterministic synthetic retail analytics pipeline with validated relationships, dimensional metrics and BI-ready outputs.
+[Pre-release v0.2.1](https://github.com/ahmadrastibarzoki/ChatHandoffKit/releases/tag/v0.2.1) · [CI](https://github.com/ahmadrastibarzoki/ChatHandoffKit/actions) · [Project memory guide](https://ahmadrastibarzoki.ir/insights/portable-ai-project-memory-checkpoint-resume-guide/)
 
-[![CI](https://github.com/ahmadrastibarzoki/retail-analytics-engineering/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ahmadrastibarzoki/retail-analytics-engineering/actions/workflows/ci.yml)
+### Research & data engineering
 
-**[Rahkaran ERP → MySQL Integration](https://github.com/ahmadrastibarzoki/rahkaran-erp-mysql-integration)** · REST APIs, MySQL, Docker
+| Project | Focus | Evidence |
+| --- | --- | --- |
+| [Graph Anomaly Detection](https://github.com/ahmadrastibarzoki/graph-anomaly-detection) | GAT, graph autoencoders, MST-geodesic regularization | [Reproduced WDBC results](https://github.com/ahmadrastibarzoki/graph-anomaly-detection/tree/main/results/public/wdbc-official-v01), separate from historical thesis results |
+| [Retail Analytics Engineering](https://github.com/ahmadrastibarzoki/retail-analytics-engineering) | Python, pandas, synthetic dimensional metrics and data validation | [CI](https://github.com/ahmadrastibarzoki/retail-analytics-engineering/actions/workflows/ci.yml) |
+| [ERP → MySQL Integration](https://github.com/ahmadrastibarzoki/rahkaran-erp-mysql-integration) | REST APIs, validation, checkpointing and idempotent upserts | [CI](https://github.com/ahmadrastibarzoki/rahkaran-erp-mysql-integration/actions/workflows/ci.yml); independent synthetic reference, not an official ERP connector |
 
-A clean-room, synthetic reference integration with pagination, retries, validation, checkpointing, idempotent upserts and audit records. Not an official ERP implementation or production connector.
+### Teaching & web engineering
 
-[![CI](https://github.com/ahmadrastibarzoki/rahkaran-erp-mysql-integration/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ahmadrastibarzoki/rahkaran-erp-mysql-integration/actions/workflows/ci.yml)
+| Project | Focus | Explore |
+| --- | --- | --- |
+| [Applied AI Masterclass](https://github.com/ahmadrastibarzoki/applied-ai-masterclass) | Independent, tested examples for a three-level, 28-session Persian course designed for Pelle be Pelle | [Case study](https://ahmadrastibarzoki.ir/projects/applied-ai-masterclass/) · [CI](https://github.com/ahmadrastibarzoki/applied-ai-masterclass/actions/workflows/ci.yml) |
+| [Personal Website](https://github.com/ahmadrastibarzoki/personal-website) | Astro, bilingual portfolio, technical SEO, accessibility and build validation | [Live site](https://ahmadrastibarzoki.ir/) · [Checks](https://github.com/ahmadrastibarzoki/personal-website/actions) |
+| [Adad Roshan](https://github.com/ahmadrastibarzoki/adadroshan-website) | Persian-language website demonstration | [Source](https://github.com/ahmadrastibarzoki/adadroshan-website); contact form is not live |
 
-### Web & digital engineering
+## Technical focus
 
-**[Personal Website](https://github.com/ahmadrastibarzoki/personal-website)** · Astro, bilingual content, technical SEO
-
-The source of my professional portfolio, research notes, publications and technical articles in English and Persian. [Visit website](https://ahmadrastibarzoki.ir/) · [Build and deployment checks](https://github.com/ahmadrastibarzoki/personal-website/actions).
-
-**[Adad Roshan](https://github.com/ahmadrastibarzoki/adadroshan-website)** · Web engineering
-
-A Persian-language demonstration website with home, blog, about and contact pages. The demo contact form does not provide live submission.
-
-## Current focus
-
-- Enterprise data platforms, architecture, governance, ERP/API integration and BI.
-- AI-assisted workflows and agents, MCP integrations, RAG, local LLMs and automation.
-- Reliable tool use, human approval, validation, observability and failure recovery.
-- Reproducible ML experiments, graph learning and anomaly detection.
-
-## Technical toolkit
-
-| Domain | Tools and methods |
+| Area | Tools & methods |
 | --- | --- |
-| Data engineering | Python, SQL, REST APIs, ETL/ELT, MySQL, PostgreSQL, SQL Server |
+| AI systems & automation | LLMs, MCP, RAG, n8n, Ollama, tool use, human approval and output validation |
+| Data platforms | Python, SQL, REST APIs, ETL/ELT, SQLAlchemy, MySQL, PostgreSQL, SQL Server |
+| Machine learning | scikit-learn, PyTorch, PyTorch Geometric, TensorFlow, GNNs, anomaly detection |
 | Analytics & BI | pandas, NumPy, Apache Superset, Power BI |
-| AI & machine learning | scikit-learn, PyTorch, PyTorch Geometric, TensorFlow, GNNs |
-| AI systems & automation | LLMs, RAG, MCP, n8n, Ollama, workflow design |
-| Software & reliability | Git, GitHub Actions, Docker, testing, data validation, reproducibility |
-
-## Research & teaching
-
-**[Applied AI Course — Pelle be Pelle](https://ahmadrastibarzoki.ir/projects/applied-ai-masterclass)** · Curriculum design, instruction & recording
-
-A three-level, 28-session Persian applied AI course designed for Pelle be Pelle, moving from AI foundations through professional applications to automation and agentic systems. [Independent, tested Python examples](https://github.com/ahmadrastibarzoki/applied-ai-masterclass) · [Official course enrollment](https://www.pellebepelle.com/landing/).
-
-
-My research interests span graph machine learning, unsupervised anomaly detection, representation learning and responsible generative AI. My teaching focuses on applied AI, Python, SQL, machine learning and mathematics, with practical projects and explicit evaluation.
-
-[Research interests](https://ahmadrastibarzoki.ir/research) · [Publications](https://ahmadrastibarzoki.ir/publications) · [Academic profile](https://scholar.google.com/citations?user=oDTmVngAAAAJ)
+| Software & reliability | FastAPI, Git, GitHub Actions, Docker, testing, data quality and reproducibility |
 
 ## Recent writing
 
-- [Measuring AI Search Visibility Without Inventing a GEO Score](https://ahmadrastibarzoki.ir/insights/measuring-ai-search-visibility-without-inventing-a-geo-score) — November 28, 2026
-- [Portable AI Project Memory: A Practical Checkpoint and Resume Guide](https://ahmadrastibarzoki.ir/insights/portable-ai-project-memory-checkpoint-resume-guide) — November 23, 2026
-- [Human-in-the-Loop AI Workflows: Approval, Audit and Failure Recovery](https://ahmadrastibarzoki.ir/insights/human-in-the-loop-ai-workflows-approval-audit-failure-recovery) — November 18, 2026
+- [n8n vs Make vs Zapier: Costs, Self-Hosting and Automation Trade-offs](https://ahmadrastibarzoki.ir/insights/n8n-vs-make-vs-zapier/) — Dec 7, 2026
+- [n8n AI Workflow Tutorial: From Webhook to Validated Output](https://ahmadrastibarzoki.ir/insights/n8n-ai-workflow-webhook-validated-output/) — Dec 2, 2026
+- [Measuring AI Search Visibility Without Inventing a GEO Score](https://ahmadrastibarzoki.ir/insights/measuring-ai-search-visibility-without-inventing-a-geo-score/) — Nov 28, 2026
 
-[All articles — English](https://ahmadrastibarzoki.ir/insights) · [مقالات فارسی](https://ahmadrastibarzoki.ir/fa/insights)
+[All articles — English](https://ahmadrastibarzoki.ir/insights/) · [مقالات فارسی](https://ahmadrastibarzoki.ir/fa/insights/)
 
-## Connect
+## Research, teaching & collaboration
 
-For research, engineering and professional collaboration, reach me through [LinkedIn](https://www.linkedin.com/in/ahmad-rasti-barzoki) or the [contact page](https://ahmadrastibarzoki.ir/contact).
+[Research interests](https://ahmadrastibarzoki.ir/research/) · [Publications](https://ahmadrastibarzoki.ir/publications/) · [Applied AI course case study](https://ahmadrastibarzoki.ir/projects/applied-ai-masterclass/) · [Official course enrollment](https://www.pellebepelle.com/landing/)
 
-Public engineering examples use synthetic or explicitly documented research data. Private enterprise systems and confidential materials are not part of this portfolio.
+For research and engineering collaboration, reach me through [LinkedIn](https://www.linkedin.com/in/ahmad-rasti-barzoki) or my [contact page](https://ahmadrastibarzoki.ir/contact/).
+
+Public examples use synthetic or explicitly documented research data. Private enterprise systems and confidential materials are not part of this portfolio.
